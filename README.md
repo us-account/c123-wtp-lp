@@ -23,6 +23,6 @@ Googleマップに保存した場所が、知らないうちに消えていな�
 | [全角半角・空白の統一](https://us-account.github.io/c123-wtp-lp/text-normalize/) | コピーした表の全角と半角、余分な空白をそろえます |
 | [請求書の自動作成](https://us-account.github.io/c123-wtp-lp/invoice/) | 取引一覧CSVから、取引先ごとの請求書をまとめて作り印刷・PDF保存できます（インボイス対応） |
 
-Excel・GASの無料ツールはほかに [office-tools-jp](https://github.com/us-account/office-tools-jp) にもあります。
+新しい無料ツールは [ustoolstudio.com/tools/](https://ustoolstudio.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=c123-wtp-lp) に増やしています。Excel・GASの無料ツールは [office-tools-jp](https://github.com/us-account/office-tools-jp) にもあります。
 
 作成: Us.Tool
